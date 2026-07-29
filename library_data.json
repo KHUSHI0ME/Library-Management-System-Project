@@ -1,0 +1,24 @@
+{
+  "books": {
+    "1": {
+      "book_id": 1,
+      "title": "AI/ML CheetSheet Book",
+      "author": "Khushi Khandelwal",
+      "isbn": "978-0-13-468599-1",
+      "total_copies": 2,
+      "available_copies": 2
+    }
+  },
+  "members": {
+    "1": {
+      "member_id": 1,
+      "name": "Dhruv",
+      "email": "dhruv@13",
+      "phone": "700700800"
+    }
+  },
+  "loans": {},
+  "next_book_id": 2,
+  "next_member_id": 2,
+  "next_loan_id": 1
+}
